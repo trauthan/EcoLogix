@@ -1,4 +1,4 @@
-"""EcoLogix: Green Logistics & Carbon Footprint Tracking Portal (Streamlit web portal)."""
+"""EcoLogix: Green Logistics & Carbon Footprint Tracking Portal (Streamlit web portal).""" 
 import datetime as dt
 
 import folium
@@ -14,7 +14,7 @@ from auth import verify_password
 from emissions import GREEN_LIMIT_G_PER_KM, calculate_co2
 from validation import fuel_capacity_warning, validate_trip
 
-# Set to your published Power BI report URL to embed the dashboard.
+# Set to your published Power BI report URL to embed the dashboard .
 POWERBI_EMBED_URL = None
 
 REPORTS = {
